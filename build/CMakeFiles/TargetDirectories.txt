@@ -1,0 +1,3 @@
+/home/sundeep-kumar/Downloads/Document from Sundeep Kumar (2)/bitonic_sort/build/CMakeFiles/bitonic_sort.dir
+/home/sundeep-kumar/Downloads/Document from Sundeep Kumar (2)/bitonic_sort/build/CMakeFiles/edit_cache.dir
+/home/sundeep-kumar/Downloads/Document from Sundeep Kumar (2)/bitonic_sort/build/CMakeFiles/rebuild_cache.dir
